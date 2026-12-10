@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phantom Studios</title>
+<meta name="description" content="Phantom Studios makes mobile games, including Banana Brigade: Idle Heroes.">
+<link rel="icon" type="image/png" href="banana-brigade-icon.png">
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --card: #ffffff;
+    --text: #2b2420;
+    --muted: #6d625a;
+    --accent: #e0861a;
+    --accent-dark: #b9660a;
+    --border: #e6dccd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1916;
+      --card: #27231f;
+      --text: #f3ece3;
+      --muted: #b3a89c;
+      --accent: #f0a03a;
+      --accent-dark: #f7b968;
+      --border: #3a342e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 32px; }
+  header h1 { margin: 0; font-size: 2.2rem; letter-spacing: -0.02em; }
+  header p { margin: 6px 0 0; color: var(--muted); font-size: 1.05rem; }
+  h2 { margin: 44px 0 16px; font-size: 1.25rem; }
+  .game {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 20px;
+  }
+  .game img { width: 112px; height: 112px; border-radius: 22px; flex-shrink: 0; }
+  .game h3 { margin: 0 0 6px; font-size: 1.2rem; }
+  .game p { margin: 0 0 14px; color: var(--muted); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  .button {
+    display: inline-block;
+    padding: 9px 16px;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .button.secondary { background: transparent; color: var(--accent-dark); border: 1px solid var(--border); }
+  .button:hover { filter: brightness(1.08); }
+  a { color: var(--accent-dark); }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.92rem; }
+  @media (max-width: 520px) {
+    .game { flex-direction: column; }
+    .game img { width: 88px; height: 88px; border-radius: 18px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Phantom Studios</h1>
+    <p>Small studio, fun mobile games.</p>
+  </header>
+
+  <h2>Our games</h2>
+  <article class="game">
+    <img src="banana-brigade-icon.png" alt="Banana Brigade: Idle Heroes icon">
+    <div>
+      <h3>Banana Brigade: Idle Heroes</h3>
+      <p>Lead a brave monkey and a brigade of animal heroes through 50 areas, an endless tower and dungeons. Pick a new power every level, star up your gear to unlock new abilities, and keep earning while you're away.</p>
+      <div class="buttons">
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.bananabrigade.phantomstudios">Get it on Google Play</a>
+        <a class="button secondary" href="https://sites.google.com/view/bananabrigade-privacy/home">Privacy policy</a>
+      </div>
+    </div>
+  </article>
+
+  <h2>Contact</h2>
+  <p>Questions, bug reports or feedback? Email <a href="mailto:phantomstudios07@gmail.com">phantomstudios07@gmail.com</a>.</p>
+
+  <footer>&copy; 2026 Phantom Studios</footer>
+</main>
+</body>
+</html>
